@@ -5,6 +5,7 @@
 ![Reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/mattchen1029/fridge-3am-image-20261212/reward.svg)
 
 Entry for the make.fun bounty [One Image: The Fridge at 3 A.M.](https://make.fun/c/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
+([bounty page](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d))
 
 The fridge door has just opened at 3:00 AM and the food is frozen
 mid-secret-meeting, staring straight at whoever caught them. Pizza was
